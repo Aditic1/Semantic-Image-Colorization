@@ -1,0 +1,21 @@
+# Python
+checkpoints/
+*.pth
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+*.egg-info/
+
+# Environment / secrets
+.env
+.env.local
+
+# Frontend (Node/React)
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/.env
+
+# OS junk
+.DS_Store
